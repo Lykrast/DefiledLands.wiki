@@ -6,6 +6,7 @@
 ## Content
 
 * [[Blocks]]
+* [[Items]]
 * [[Plants]]
 * [[Ores]]
 * [[Monsters]]
