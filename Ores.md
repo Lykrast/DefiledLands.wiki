@@ -6,7 +6,7 @@ Both Hephaestite Ore and Blocks emit light and will deal damage and set on fire 
 
 # Umbrium
 
-Umbrium is obtained when Iron is [[defiled|Blocks]]. Umbrium Ore can be smelted into ingots which can then be used to make [[tools]] or [[Healing Pads|Blocks]].
+Umbrium is obtained when Iron is [[defiled|Blocks]]. Umbrium Ore can be smelted into ingots which can then be used to make [[tools]], [[Healing Pads|Blocks]] and the [[Umbra Blaster]].
 
 # Scarlite
 
