@@ -2,8 +2,9 @@
 
 When the [[Defiled Lands]] spread to certain blocks, this will create the following defiled blocks :
 
-* Stone -> Defiled Stone
+* Stone/Cobblestone/Andesite/Diorite/Granite -> Defiled Stone
 * Stone Bricks -> Defiled Stone Bricks
+* Cracked Stone Bricks -> Cracked Defiled Stone Bricks
 * Dirt -> Defiled Dirt
 * Grass -> Defiled Grass
 * Sand -> Defiled Sand
