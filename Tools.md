@@ -11,3 +11,11 @@ Umbrium Tools are made from [[Umbrium Ingots|Ores]]. They are more durable and m
 The Scarlite Reaver is made from [[Scarlite|Ores]] and a [[Black Heart|Items]]. It is more enchantable than a diamond sword and attacks faster, but only deals as much damage as an iron sword.
 
 Hitting living things with it will cause a very short burst of regeneration on the wielder.
+
+# Umbra Blaster
+
+The Umbra Blaster is a deadly weapon that uses [[Blastem Fruits and Blazing Blastem Fruits|Items]] as ammunition. It can fire them faster than by hand and can also receive various [[enchantments]].
+
+# Concussion Smaher
+
+The Concussion Smasher allows to create non block damaging explosions around the user after a short charging time. It can receive various [[enchantments]].
