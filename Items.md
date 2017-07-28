@@ -1,8 +1,8 @@
 # Blastem Fruit
 
-Blastem Fruit are harvested from mature [[Blastems|Plants]]. They can be thrown like snowballs and explode on impact. Used as ammo for the [[Umbra Blaster]].
+Blastem Fruit are harvested from mature [[Blastems|Plants]]. They can be thrown like snowballs and explode on impact. Used as ammo for the [[Umbra Blaster|Tools]].
 
-They can be crafted with [[Hephaestite|Ores]] to get Blazing Blastem Fruits, which make a bigger explosion and sets things on fire, and can also be used as ammo for the [[Umbra Blaster]].
+They can be crafted with [[Hephaestite|Ores]] to get Blazing Blastem Fruits, which make a bigger explosion and sets things on fire, and can also be used as ammo for the [[Umbra Blaster|Tools]].
 
 # Defilement Powder
 
@@ -10,7 +10,7 @@ Defilement Powder can be made from [[Scuronotte|Plants]]. Right clicking any [[d
 
 # Scuttler Eye
 
-Scuttler Eyes are dropped by [[Scuttlers|Monsters]]. They can be eaten, giving Night Vision, Nausea and Hunger for a few seconds. Used to craft the [[Umbra Blaster]].
+Scuttler Eyes are dropped by [[Scuttlers|Monsters]]. They can be eaten, giving Night Vision, Nausea and Hunger for a few seconds. Used to craft various useful [[tools]].
 
 # Black Heart
 
