@@ -11,3 +11,4 @@
 * [[Ores]]
 * [[Monsters]]
 * [[Tools]]
+* [[Enchantments]]
