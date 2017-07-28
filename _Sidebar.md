@@ -11,4 +11,3 @@
 * [[Ores]]
 * [[Monsters]]
 * [[Tools]]
-* [[Umbra Blaster]]
