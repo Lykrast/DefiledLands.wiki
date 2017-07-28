@@ -8,7 +8,8 @@ It will use the same logic as the vanilla bow to determinite which ammunition to
 
 The Umbra Blaster can received Unbreaking and Mending just like any other tool with durability, in addition to the following unique enchantments :
 
-* **Safeguard** : explosions no longer destroy blocks
 * **Sharpshooter (I-III)** : increase the range of fired projectiles
+* **Economical (I-IV)** : give a chance to not consume ammo when firing
+* **Safeguard** : explosions no longer destroy blocks
 * **Destructive (I-V)** : increase direct hit damage as well as the explosion's size
-* **Blazing** : normal [[Blastem Fruits|Items]] are automatically converted as blazing ones
+* **Blazing** : normal [[Blastem Fruits|Items]] are automatically converted to blazing ones
