@@ -1,10 +1,10 @@
 **Overview**
 
 * [[Home]]
-* [[Defiled Lands]]
 
 ## Content
 
+* [[Defiled Lands]]
 * [[Blocks]]
 * [[Items]]
 * [[Plants]]
@@ -12,3 +12,4 @@
 * [[Monsters]]
 * [[Tools]]
 * [[Enchantments]]
+* [[Conjuration Altar]]
