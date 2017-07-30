@@ -2,7 +2,7 @@ All monsters only spawn in the [[Defiled Lands]] and aren't affected by the vari
 
 # Book Wyrm
 
-See [[Book Wyrms]].
+See [[Book Wyrm]].
 
 # Scuttler
 
