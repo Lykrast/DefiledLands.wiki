@@ -6,15 +6,19 @@ Tenebra Tools are made from [[Tenebra Planks|Blocks]]. They are like wooden tool
 
 Umbrium Tools are made from [[Umbrium Ingots|Ores]]. They are more durable and more easily enchanted than iron tools, but mine slightly slower.
 
+# Umbra Blaster
+
+The Umbra Blaster is a deadly weapon that uses [[Blastem Fruits and Blazing Blastem Fruits|Items]] as ammunition. It can fire them faster than by hand and can also receive various [[enchantments]].
+
 # Scarlite Reaver
 
 The Scarlite Reaver is made from [[Scarlite|Ores]] and a [[Black Heart|Items]]. It is more enchantable than a diamond sword and attacks faster, but only deals as much damage as an iron sword.
 
 Hitting living things with it will cause a very short burst of regeneration on the wielder.
 
-# Umbra Blaster
+# Scarlite Razor
 
-The Umbra Blaster is a deadly weapon that uses [[Blastem Fruits and Blazing Blastem Fruits|Items]] as ammunition. It can fire them faster than by hand and can also receive various [[enchantments]].
+The Scarlite Razor is a fast attacking, but low damage and low durability sword. Holding right click allows the use to take damage in order to regain some lost hunger.
 
 # Concussion Smaher
 
