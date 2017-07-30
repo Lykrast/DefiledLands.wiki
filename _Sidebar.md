@@ -11,4 +11,4 @@
 * [[Monsters]]
 * [[Tools]]
 * [[Enchantments]]
-* [[Book Wyrms]]
+* [[Book Wyrm]]
