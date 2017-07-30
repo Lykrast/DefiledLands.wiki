@@ -20,7 +20,7 @@ Hitting living things with it will cause a very short burst of regeneration on t
 
 The Scarlite Razor is a fast attacking, but low damage and low durability sword. Holding right click allows the use to take damage in order to regain some lost hunger.
 
-# Concussion Smaher
+# Concussion Smasher
 
 The Concussion Smasher allows to create non block damaging explosions around the user after a short charging time. It can receive various [[enchantments]].
 
