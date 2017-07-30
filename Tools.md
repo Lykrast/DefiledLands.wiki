@@ -19,3 +19,7 @@ The Umbra Blaster is a deadly weapon that uses [[Blastem Fruits and Blazing Blas
 # Concussion Smaher
 
 The Concussion Smasher allows to create non block damaging explosions around the user after a short charging time. It can receive various [[enchantments]].
+
+# Book Wyrm Analyzer
+
+Right clicking on a [[Book Wyrm]] with this tool will print its stats to the chat for the player.
