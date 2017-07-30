@@ -14,7 +14,7 @@ Scuttler Eyes are dropped by [[Scuttlers|Monsters]]. They can be eaten, giving N
 
 # Black Heart
 
-Black Hearts are dropped by [[Shamblers and Twisted shamblers|Monsters]]. They can be eaten, giving Nausea, Slowness, Mining Fatigue, Weakness, Wither and Hunger for a few seconds. Used to craft the [[Scarlite Reaver|Tools]].
+Black Hearts are dropped by [[Shamblers and Twisted shamblers|Monsters]]. They can be eaten, giving Nausea, Slowness, Mining Fatigue, Weakness, Wither and Hunger for a few seconds. Used to craft several health/hunger related [[tools]].
 
 # Foul Slime
 
@@ -23,3 +23,7 @@ Foul Slime is dropped by [[Hosts and Defiled Slimes|Monsters]]. It can be crafte
 # Foul Candy
 
 Foul Candies are crafted from Foul Slime, sugar and paper. They can be eaten faster than normal food but give a few seconds of Nausea.
+
+# Calling Stone
+
+The Calling Stone is a one time use item which, when used on an active [[Conjuring Altar]], summons [[The Destroyer|Bosses]].
