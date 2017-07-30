@@ -5,10 +5,11 @@
 * [[Blocks]]
 * [[Plants]]
 * [[Ores]]
-* [[Conjuration Altar]]
+* [[Conjuring Altar]]
 ## Other content
 * [[Items]]
 * [[Monsters]]
+* [[Bosses]]
 * [[Tools]]
 * [[Enchantments]]
 * [[Book Wyrm]]
