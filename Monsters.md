@@ -1,5 +1,9 @@
 All monsters only spawn in the [[Defiled Lands]] and aren't affected by the various nefast [[plants]]
 
+# Book Wyrm
+
+See [[Book Wyrms]].
+
 # Scuttler
 
 Scuttlers are aggressive spider like creatures that will try to circle their target while attacking them. Unlike other monsters, they can spawn in broad light, albeit with at a reduced rate.
