@@ -12,4 +12,4 @@
 * [[Tools]]
 * [[Enchantments]]
 * [[Book Wyrm]]
-* [[Book Wyrm Breedin]]
+* [[Book Wyrm Breeding]]
