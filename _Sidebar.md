@@ -1,15 +1,14 @@
 **Overview**
-
 * [[Home]]
-
-## Content
-
+## World
 * [[Defiled Lands]]
 * [[Blocks]]
-* [[Items]]
 * [[Plants]]
 * [[Ores]]
+* [[Conjuration Altar]]
+## Other content
+* [[Items]]
 * [[Monsters]]
 * [[Tools]]
 * [[Enchantments]]
-* [[Conjuration Altar]]
+* [[Book Wyrms]]
