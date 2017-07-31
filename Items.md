@@ -24,6 +24,16 @@ Foul Slime is dropped by [[Hosts and Defiled Slimes|Monsters]]. It can be crafte
 
 Foul Candies are crafted from Foul Slime, sugar and paper. They can be eaten faster than normal food but give a few seconds of Nausea.
 
+# Book Wyrm (meat)
+
+Raw Book Wyrm is dropped by [[Book Wyrms|Book Wyrm]], and can either be eaten raw (can cause Hunger) or be cooked for better hunger value and saturation.
+
+# Book Wyrm Scale
+
+Book Wyrm Scales are dropped from [[Book Wyrms|Book Wyrm]], and can be used to make [[armor]].
+
+Golden Book Wyrm Scales are dropped by [[golden ones|Book Wyrm Breeding]] and can either be smelted into Gold Nuggets or used to make [[armor]].
+
 # Calling Stone
 
 The Calling Stone is a one time use item which, when used on an active [[Conjuring Altar]], summons [[The Destroyer|Bosses]].
