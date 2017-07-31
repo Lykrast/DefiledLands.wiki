@@ -11,6 +11,7 @@
 * [[Monsters]]
 * [[Bosses]]
 * [[Tools]]
+* [[Armor]]
 * [[Enchantments]]
 * [[Book Wyrm]]
 * [[Book Wyrm Breeding]]
