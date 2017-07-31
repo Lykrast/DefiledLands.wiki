@@ -1,5 +1,7 @@
 Book Wyrms are neutral monsters that spawn in the [[Defiled Lands]] like animals, and are currently the only non hostile [[mob|Monsters]] from it.
 
+They drop [[Raw Book Wyrm|Items]] and [[Book Wyrm Scales|Items]].
+
 # Enchanted Book Recycling
 
 Book Wyrms can be fed Enchanted Books, which they will take time to digest. Once enough books have been fed, they will create a fresh new Enchanted Book.
