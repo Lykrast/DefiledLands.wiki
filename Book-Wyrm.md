@@ -1,3 +1,4 @@
+![A group of wild Book Wyrms](https://media-elerium.cursecdn.com/attachments/214/471/2017-08-01_17.png)
 Book Wyrms are neutral monsters that spawn in the [[Defiled Lands]] like animals, and are currently the only non hostile [[mob|Monsters]] from it.
 
 They drop [[Raw Book Wyrm|Items]] and [[Book Wyrm Scales|Items]].
