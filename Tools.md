@@ -27,3 +27,11 @@ The Concussion Smasher allows to create non block damaging explosions around the
 # Book Wyrm Analyzer
 
 Right clicking on a [[Book Wyrm]] with this tool will print its stats to the chat for the player, as well as the time remaining until it can reproduce (for adults) and the remaining time until it becomes an adult (for babies).
+
+# Ravaging Tools
+
+The Ravaging Pickaxe, Shovel and Axe are made from a [[Ravaging Ingot|Items]], they have high durability and low enchantability. They have the ability to break blocks such as stone instantly, but will never drop anything when destroying blocks with them
+
+# The Ravager
+
+The Ravager is made with a [[Ravaging Ingot|Items]], it has high durability and fires [[Pellets|Items]].
