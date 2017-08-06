@@ -13,5 +13,6 @@
 * [[Tools]]
 * [[Armor]]
 * [[Enchantments]]
+* [[Potion Effects]]
 * [[Book Wyrm]]
 * [[Book Wyrm Breeding]]
