@@ -37,3 +37,18 @@ Golden Book Wyrm Scales are dropped by [[golden ones|Book Wyrm Breeding]] and ca
 # Calling Stone
 
 The Calling Stone is a one time use item which, when used on an active [[Conjuring Altar]], summons [[The Destroyer|Bosses]].
+
+# Ravaging Essence
+
+Ravaging Essence is dropped by [[The Destroyer|Bosses]], used to craft some powerful items.
+
+# Ravaging Ingot
+
+Ravaging Ingots are made from [[Umbrium|Ores]] and Ravaging Essence. Used to craft [[Ravaging Tools|Tools]].
+
+# Pellets
+
+Pellets are fired by [[The Ravager|Tools]], and each has unique effects.
+* [[Umbrium|Ores]] Pellets are made with [[Umbrium Ingots|Ores]], they're the most basic ones and only deal damage
+* Spiked Pellets are made with [[Vilespine|Plants]], in addition to damage, they apply [[Bleeding|Potion Effects]] that increases in potency with each hit
+* Ravaging Pellets are made with Ravaging Ingots, they deal the most damage and apply [[Vulnerability|Potion Effects]]
