@@ -12,7 +12,8 @@ Most [[tools]] can be enchanted at an Enchanting Table or at an Anvil. In additi
 
 **Max level** : III
 
-**Compatible items** : [[Umbra Blaster|Tools]]
+**Compatible items** : [[Umbra Blaster|Tools]], [[The Ravager|Tools]]
+
 
 **Effect** : increases projectile speed (and thus range) and reduces inaccuracy
 
@@ -20,7 +21,7 @@ Most [[tools]] can be enchanted at an Enchanting Table or at an Anvil. In additi
 
 **Max level** : IV
 
-**Compatible items** : [[Umbra Blaster|Tools]]
+**Compatible items** : [[Umbra Blaster|Tools]], [[The Ravager|Tools]]
 
 **Effect** : gives a chance to not consume ammo when firing (ammo is still required)
 
