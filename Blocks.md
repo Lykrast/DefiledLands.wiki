@@ -9,13 +9,14 @@ When the [[Defiled Lands]] spread to certain blocks, this will create the follow
 * Grass -> Defiled Grass
 * Sand -> Defiled Sand
 * Sandstone -> Defiled Sandstone
+* Gravel -> Defiled Gravel
 * Coal Ore/Block -> [[Hephaestite Ore/Block|Ores]]
 * Iron Ore/Block -> [[Umbrium Ore/Block|Ores]]
 * Diamond Ore/Block -> [[Scarlite Ore/Block|Ores]]
 
 # Tenebra Wood
 
-Tenebra Logs can be obtained from [[Tenebra Trees|Plants]] and can then be refined into planks and into doors and [[tools]]. While they defiled nearby blocks, they can't be obtained by defiling
+Tenebra Logs can be obtained from [[Tenebra Trees|Plants]] and can then be refined into planks and into doors. While they defile nearby blocks, they can't be obtained by defiling
 
 # Healing Pad
 
