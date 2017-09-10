@@ -1,7 +1,3 @@
-# Tenebra Tools
-
-Tenebra Tools are made from [[Tenebra Planks|Blocks]]. They are like wooden tools except more durable (but less than stone), mine faster (but slower than stone), deal as much damage as stone tools and are more easily enchanted.
-
 # Umbrium Tools
 
 Umbrium Tools are made from [[Umbrium Ingots|Ores]]. They are more durable and more easily enchanted than iron tools, but mine slightly slower.
