@@ -41,8 +41,8 @@ Each enchantment has a "level value" based on the minimum level required to get 
 |Sweeping Edge|5|14|23|
 |Thorns|10|30|50|
 |Unbreaking|5|13|21|
-|[[Destructive|Enchantments]]|1|11|21|31|41|
-|[[Sharpshooter|Enchantments]]|1|9|17|
-|[[Economical|Enchantments]]|5|13|21|29|
-|[[Safeguard|Enchantments]]|1|
-|[[Blazing|Enchantments]]|20|
+|Destructive|1|11|21|31|41|
+|Sharpshooter|1|9|17|
+|Economical|5|13|21|29|
+|Safeguard|1|
+|Blazing|20|
